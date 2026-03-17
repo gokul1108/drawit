@@ -14,9 +14,7 @@ const app = express();
 app.use(express.json());
 
 app.post("/api/v1/auth/signup", async (req, res) => {
-  console.log("Request received at /signup ......",req.body);
   const { email, password, name } = req.body;
-  console.log(req.body);
   const result = CreateuserSchema.safeParse({
     email,
     password,
